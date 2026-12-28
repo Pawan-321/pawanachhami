@@ -3,6 +3,12 @@ import { ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
+    title: "Delivery Platform on AWS EKS",
+    description: "CI/CD and GitOps platform that deploys the Postal mail server, built with Terraform, Jenkins and Argo CD, with Grafana monitoring.",
+    tags: ["AWS", "Kubernetes", "Terraform", "Argo CD", "Jenkins"],
+    link: "https://github.com/pawan-321/dp-gitops",
+  },
+  {
     title: "Predictive House Price Analysis",
     description: "Machine learning model to predict housing prices using feature engineering and regression algorithms.",
     tags: ["Python", "Scikit-learn", "Pandas"],
@@ -40,7 +46,7 @@ const ProjectsSection = () => (
         {projects.map((p, i) => (
           <motion.a
             key={i}
-            href="https://github.com/Pawan-321"
+            href={p.link ?? "https://github.com/Pawan-321"}
             target="_blank"
             rel="noopener noreferrer"
             initial={{ opacity: 0, y: 20 }}
