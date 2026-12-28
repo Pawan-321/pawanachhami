@@ -22,16 +22,6 @@ const projects = [
     description: "Cloud-native microservices architecture with container orchestration and monitoring.",
     tags: ["Kubernetes", "Docker", "Prometheus"],
   },
-  {
-    title: "DevOps Mini-Project",
-    description: "Infrastructure automation project using Terraform and Ansible for provisioning and config management.",
-    tags: ["Terraform", "Ansible", "AWS"],
-  },
-  {
-    title: "Flask Docker Demo",
-    description: "Containerized Flask application showcasing Docker best practices and multi-stage builds.",
-    tags: ["Flask", "Docker", "Python"],
-  },
 ];
 
 const ProjectsSection = () => (

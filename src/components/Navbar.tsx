@@ -34,13 +34,6 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <a
-          href="/CV_pawan_new.pdf"
-          download
-          className="hidden rounded-md border border-primary px-4 py-2 font-mono text-sm text-primary transition-all hover:bg-primary hover:text-primary-foreground hover:box-glow md:inline-block"
-        >
-          Resume
-        </a>
 
         {/* Mobile toggle */}
         <button className="text-foreground md:hidden" onClick={() => setOpen(!open)}>
@@ -69,15 +62,6 @@ const Navbar = () => {
                   </a>
                 </li>
               ))}
-              <li>
-                <a
-                  href="/CV_pawan_new.pdf"
-                  download
-                  className="inline-block rounded-md border border-primary px-4 py-2 font-mono text-sm text-primary"
-                >
-                  Resume
-                </a>
-              </li>
             </ul>
           </motion.div>
         )}
