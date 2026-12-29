@@ -10,21 +10,28 @@ const projects = [
   },
   {
     title: "Predictive House Price Analysis",
+    link: "https://github.com/Pawan-321/predictive-house-analysis",
+    link: "https://github.com/Pawan-321/predictive-house-analysis",
     description: "Machine learning model to predict housing prices using feature engineering and regression algorithms.",
     tags: ["Python", "Scikit-learn", "Pandas"],
   },
   {
     title: "Wine Quality Prediction",
+    link: "https://github.com/Pawan-321/wine-quality-prediction",
+    link: "https://github.com/Pawan-321/wine-quality-prediction",
     description: "Classification model to assess wine quality based on physicochemical properties.",
     tags: ["Python", "ML", "NumPy"],
   },
   {
     title: "Chatbot – DevOps Project",
+    link: "https://github.com/Pawan-321/chatbot-devops-project",
     description: "End-to-end chatbot deployed with CI/CD pipelines and containerized infrastructure.",
     tags: ["Docker", "CI/CD", "Python"],
   },
   {
     title: "Microservices App",
+    link: "https://github.com/Pawan-321/microservices-app",
+    link: "https://github.com/Pawan-321/microservices-app",
     description: "Cloud-native microservices architecture with container orchestration and monitoring.",
     tags: ["Kubernetes", "Docker", "Prometheus"],
   },
